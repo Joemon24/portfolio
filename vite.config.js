@@ -24,6 +24,7 @@ export default defineConfig({
         ['components/REACT-BITS-LICENSE.txt', 'assets/REACT-BITS-LICENSE.txt'],
         ['.nojekyll', '.nojekyll'],
         ['404.html', '404.html'],
+        ['campaign-xanadu.html', 'campaign-xanadu.html'],
         ['assets/icon.svg', 'assets/icon.svg'],
       ]) {
         await copyFile(source, 'dist/' + destination);

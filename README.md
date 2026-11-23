@@ -58,3 +58,34 @@ The live evaluator reports semantic pass rate, request errors and p50/p95 latenc
 - **TODO:** Confirm the CoCreate Ventures internship start date and whether it is ongoing. The fact file includes the title and employer but omits the dates shown on the page pending confirmation.
 - **TODO:** Provide publishable Pingo details if you want the assistant to answer questions about it. The page currently only marks it as in progress.
 - **TODO:** Supply public evidence before adding unlisted skills, certifications, compensation preferences, or project metrics. The selector currently refuses those questions.
+
+## Anonymous web analytics
+
+Cloudflare Web Analytics uses the public site token from the setup snippet.
+The main page has one beacon with SPA measurement disabled: section navigation
+and Ryu interactions are not additional page views. Analytics adds no cookies,
+local/session storage, fingerprinting, visitor IDs, or form/chat capture.
+Cloudflare's beacon strips URL query strings and fragments from reported URLs.
+
+The permanent URL remains https://joemon24.github.io/portfolio/.
+The campaign URL remains https://joemon24.github.io/portfolio/?ref=xanadu.
+Exactly one `ref=xanadu` parameter loads a hidden, non-indexed same-origin page,
+`campaign-xanadu.html`, with its own standard Cloudflare beacon. No other values
+are accepted; duplicate ref parameters are ignored. Only a fixed file path is
+used, with no query string or parent referrer forwarded and no browser storage.
+
+In Cloudflare Web Analytics, select the `joemon24.github.io` site and filter:
+
+- Portfolio page views: Path equals `/portfolio/` (also include
+  `/portfolio/index.html` if that explicit URL is shared).
+- Xanadu campaign opens: Path equals `/portfolio/campaign-xanadu.html`.
+
+The campaign counter is an **additional page view**, not a custom event or a
+unique-person count. Do not add these two paths together for portfolio traffic;
+exclude the counter path from overall traffic and performance analysis. Its
+performance measurements describe the auxiliary frame, not the portfolio.
+Reloads and direct opens of the counter can count again; blockers or disabled
+JavaScript can prevent counting. This indicates use of the campaign link, never
+who opened it or whether they work at Xanadu. Local testing should intercept the
+beacon requests to avoid recording test traffic. The dashboard can lag behind
+successful beacon delivery.
