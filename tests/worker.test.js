@@ -5,6 +5,7 @@ import { ACTION_ARGS, FACTS, isDecision, refusal } from "../agent-contract.js";
 import worker from "../worker/index.js";
 import questions from "./questions.json" with { type: "json" };
 import heldOut from "./held-out.json" with { type: "json" };
+import projectSources from "./project-sources.json" with { type: "json" };
 
 const origin = "https://joemon24.github.io";
 const url = "https://test.workers.dev/agent";
@@ -24,6 +25,7 @@ test("facts quote the source page or have a reviewed external source, and every 
   const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
   const text = html.replace(/<br\s*\/?\s*>/gi, " ").replace(/<[^>]*>/g, "").replace(/\s+/g, " ");
   const externalSources = new Map([
+    ...Object.entries(projectSources),
     ["github_handle", "https://github.com/Joemon24"],
     ["linkedin_school", "https://www.linkedin.com/in/joemon24/"],
     ["resume_languages", "https://joemon24.github.io/portfolio/assets/Joemon-Joy-Resume.pdf"],

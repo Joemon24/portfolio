@@ -1,0 +1,16 @@
+{
+  "pingo_overview": "https://github.com/Joemon24/Pingo/blob/main/README.md",
+  "pingo_grounding": "https://github.com/Joemon24/Pingo/blob/main/README.md",
+  "pingo_reliability": "https://github.com/Joemon24/Pingo/blob/main/README.md",
+  "pingo_eval": "https://github.com/Joemon24/Pingo/blob/main/README.md",
+  "pingo_stack": "https://github.com/Joemon24/Pingo/blob/main/README.md",
+  "oushad_overview": "https://github.com/Joemon24/Oushad/blob/main/README.md",
+  "oushad_ambiguity": "https://github.com/Joemon24/Oushad/blob/main/README.md",
+  "oushad_eval": "https://github.com/Joemon24/Oushad/blob/main/README.md",
+  "oushad_stack": "https://github.com/Joemon24/Oushad/blob/main/README.md",
+  "finai_overview": "https://github.com/Joemon24/FinAI/blob/main/README.md",
+  "finai_architecture": "https://github.com/Joemon24/FinAI/blob/main/README.md",
+  "finai_reliability": "https://github.com/Joemon24/FinAI/blob/main/README.md",
+  "finai_eval": "https://github.com/Joemon24/FinAI/blob/main/backend/evals/results.json",
+  "finai_stack": "https://github.com/Joemon24/FinAI/blob/main/README.md"
+}

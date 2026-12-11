@@ -1,7 +1,7 @@
 const aliases = {
   show_best_work: ["show me your best work", "best work", "featured work"],
   replay_crash: ["break something", "replay crash", "crash replay", "replay logly"],
-  open_resume: ["resume", "open resume", "show resume", "cv"],
+  open_resume: ["resume", "open resume", "show resume", "cv", "can i see joemon s resume", "can i see joemon resume"],
   copy_email: ["copy email", "copy email address", "copy contact email"],
   contact_hiring: ["hire him", "hiring", "contact hiring", "hire joemon"],
   toggle_theme: ["toggle theme", "switch theme"],
@@ -55,7 +55,7 @@ export function matchIntent(input, projects) {
   if (retrieval) return intent("run_retrieval", retrieval[1]);
   const exact = aliasPairs.find(([phrase]) => phrase === text);
   if (exact) return intent(exact[1]);
-  const project = text.replace(/^(?:show|open|select|view) (?:me )?(?:(?:the )?project )?/, "");
+  const project = text.replace(/^(?:show|open|select|view) (?:me )?(?:the )?(?:project )?/, "").replace(/ case study$/, "");
   const names = projects.map(({ name, id }) => [normalize(name), id]);
   const projectId = fuzzyMatch(project, names);
   if (projectId) return intent("show_project", projectId);

@@ -64,7 +64,8 @@
             <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#ryu-static"/></svg>
           </button>
         </div>
-        <p>AI engineer in Bengaluru building LLM systems that keep working when things break. Open to Applied AI, agentic AI, and forward-deployed roles.</p>
+        <p>AI engineer in Bengaluru building LLM systems that keep working when things break.</p>
+        <p>Open to AI Engineer, Agentic AI Engineer, Conversational AI Engineer, AI Solutions Engineer and Forward-Deployed Engineering opportunities.</p>
         <p class="current-role"><strong>Student Innovation Assistant (Intern) at CoCreate Ventures</strong> · Sep 2025 to present</p>
         <div class="hero-links">
           <a class="primary-link" href="./assets/Joemon-Joy-Resume.pdf" download>Resume <span aria-hidden="true">↓</span><span class="file-type">PDF</span></a>
@@ -85,14 +86,61 @@
           <div class="menu-group">
             <p>Featured</p>
             <ul>
+              <li><a href="#pingo">Pingo</a></li>
+              <li><a href="#oushad">Oushad</a></li>
+              <li><a href="#finai">FinAI</a></li>
               <li><a href="#arc">ARC</a></li>
               <li><a href="#logly">Logly</a></li>
               <li><a href="#emotion">Emotion API</a></li>
-              <li><a href="#pingo">Pingo</a></li>
             </ul>
           </div>
         </nav>
         <div class="project-panels" role="region" aria-label="Selected case study" tabindex="0">
+          <article class="project-panel featured" id="pingo" aria-labelledby="pingo-title">
+            <h3 id="pingo-title">Pingo</h3>
+            <p class="project-lead">AI Customer Support Agent</p>
+            <dl class="case-facts">
+              <div><dt>Problem</dt><dd>Support replies can sound plausible while inventing product behavior or promising refunds.</dd></div>
+              <div><dt>Solution</dt><dd>Classify inquiries, retrieve PostgreSQL knowledge sections, and generate a structured, cited email draft for a human reviewer.</dd></div>
+              <div><dt>Decisions</dt><dd>Pydantic AI schemas constrain outputs. Citation checks require a retrieved article, an exact source snippet and a claim present in the reply; provenance is checked separately from factual support.</dd></div>
+              <div><dt>Reliability</dt><dd>Sensitive requests and invalid citations route to review. Processing leases and bounded attempts recover interrupted intake. Approval and Gmail sending are separate; uncertain delivery needs reconciliation. Sending is disabled by default.</dd></div>
+              <div><dt>Evaluation</dt><dd>Mocked tests cover routing, citation rejection, provider failures, duplicate intake, reviewer authorization and delivery safeguards. Claim-level evaluation supports seeded errors, extraction coverage and agreement with reference annotations.</dd></div>
+              <div><dt>Results</dt><dd>A repository-documented replay of one Bluetooth email passed citation validation in 3/10 v2 drafts and 5/10 v3 drafts. This is one-input diagnostic evidence, not a general groundedness benchmark.</dd></div>
+              <div><dt>Stack</dt><dd>Python · FastAPI · Pydantic AI · Groq · PostgreSQL · Gmail API</dd></div>
+            </dl>
+            <ol class="pipeline" aria-label="Pingo architecture"><li>Gmail intake</li><li>Classify + retrieve</li><li>Validate citations</li><li>Human review</li></ol>
+            <div class="links"><a href="https://github.com/Joemon24/Pingo">GitHub repository ↗</a><a href="https://github.com/Joemon24/Pingo/blob/main/docs/phase1b.md">Evaluation evidence ↗</a></div>
+          </article>
+          <article class="project-panel featured" id="oushad" aria-labelledby="oushad-title">
+            <h3 id="oushad-title">Oushad</h3>
+            <p class="project-lead">Voice-First Procurement Assistant</p>
+            <dl class="case-facts">
+              <div><dt>Problem</dt><dd>Spoken medicine orders can leave strength, pack size, quantity and commercial terms ambiguous.</dd></div>
+              <div><dt>Solution</dt><dd>Turn editable voice transcripts into structured purchase orders with catalog matching, clarification and retailer review. Built for the Scaler × Wispr Flow Build for Bharat Hackathon.</dd></div>
+              <div><dt>Decisions</dt><dd>Deterministic extraction and business rules keep medicine identity and quantities explicit. Integer-paise arithmetic preserves pricing accuracy. Wispr Flow supplies desktop dictation; it is not a developer API integration or an LLM.</dd></div>
+              <div><dt>Reliability</dt><dd>Unresolved medicine matches require clarification. Changes invalidate review confirmation; revised commercial terms need retailer acceptance. Transactional stock reservations keep confirmation tied to availability. Typed input remains available.</dd></div>
+              <div><dt>Evaluation</dt><dd>The authored extraction suite has 40 core fixtures and 176 additional fixtures (216 total), covering normalization, quantities, strengths, ambiguity and multilingual expressions. These measure text extraction, not live speech recognition accuracy.</dd></div>
+              <div><dt>Results</dt><dd>A hackathon procurement prototype with structured review and transaction confirmation. Demo suppliers, inventory and prices are illustrative; commercial adoption and speech accuracy are unverified.</dd></div>
+              <div><dt>Stack</dt><dd>React · Node.js · Express.js · MySQL · Wispr Flow</dd></div>
+            </dl>
+            <ol class="pipeline" aria-label="Oushad architecture"><li>Voice transcript</li><li>Extract + clarify</li><li>Review order</li><li>Confirm + reserve</li></ol>
+            <div class="links"><a href="https://github.com/Joemon24/Oushad">GitHub repository ↗</a><a href="https://github.com/Joemon24/Oushad/blob/main/procurement/tests/voice-eval.js">Evaluation evidence ↗</a></div>
+          </article>
+          <article class="project-panel featured" id="finai" aria-labelledby="finai-title">
+            <h3 id="finai-title">FinAI</h3>
+            <p class="project-lead">Agentic Financial Risk Intelligence</p>
+            <dl class="case-facts">
+              <div><dt>Problem</dt><dd>Risk explanations need reproducible financial figures and traceable policy evidence rather than model-generated arithmetic.</dd></div>
+              <div><dt>Solution</dt><dd>A synthetic portfolio risk workstation combines LangGraph orchestration, typed MCP tools and document retrieval to produce evidence-linked risk assessments.</dd></div>
+              <div><dt>Decisions</dt><dd>Nine standard read-only MCP tools calculate risk, stress losses and option Greeks, retrieve policy excerpts and assemble reports. The analyst compares typed results with backend calculations or stored stress receipts; each published claim points to an evidence field.</dd></div>
+              <div><dt>Reliability</dt><dd>Validated plans constrain tool calls to the selected portfolio and scenario. Bounded transport retries and labeled deterministic fallback handle failures. Invalid evidence fails closed; persistent limit changes use a separate approval API.</dd></div>
+              <div><dt>Evaluation</dt><dd>Checked-in reports record 50/50 portable regression tests and 12/12 deterministic golden expected outcomes. The golden suite includes calculations, citations, clarification, refusal and injected evidence faults; it is not twelve arithmetic-only cases.</dd></div>
+              <div><dt>Results</dt><dd>Controlled synthetic holdings, prices and policy excerpts support reproducible evaluation. This is a portfolio prototype, with no claim of production banking, lending, debt collection or regulatory validation.</dd></div>
+              <div><dt>Stack</dt><dd>Python · FastAPI · LangGraph · MCP · Groq (optional) · PostgreSQL / SQLite · Next.js</dd></div>
+            </dl>
+            <ol class="pipeline" aria-label="FinAI architecture"><li>Next.js workstation</li><li>LangGraph plan</li><li>Typed MCP tools</li><li>Verified evidence</li></ol>
+            <div class="links"><a href="https://github.com/Joemon24/FinAI">GitHub repository ↗</a><a href="https://github.com/Joemon24/FinAI/blob/main/backend/evals/results.json">Evaluation evidence ↗</a></div>
+          </article>
           <article class="project-panel featured" id="arc" aria-labelledby="arc-title">
             <h3 id="arc-title">ARC</h3>
             <p class="project-lead">Retrieval now respects the caller’s context limit and a separate prompt budget. <a href="https://github.com/arc-ive/arc/pull/264">PR #264</a></p>
@@ -165,10 +213,6 @@
               <div><dt>Stack</dt><dd>PyTorch, FastAPI, Docker</dd></div>
             </dl>
             <div class="links" aria-label="Emotion API links"><a href="https://github.com/Joemon24/emotion-classification">Source <span class="arrow" aria-hidden="true">↗</span></a><a href="https://emotion-classification-z9uu.onrender.com/docs">API docs <span class="arrow" aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="project-panel featured" id="pingo" aria-labelledby="pingo-title">
-            <h3 id="pingo-title">Pingo</h3>
-            <p class="project-status">In progress</p>
           </article>
         </div>
         <section class="more-work" aria-labelledby="more-work-title">
@@ -256,6 +300,9 @@
         <p id="ryu-greeting">Hi, I’m Ryu. Ask me about Joemon’s work.</p>
         <div id="ryu-suggestions" class="console-chips" aria-label="Suggested questions" role="group">
           <button type="button" data-question="What roles is he open to?" data-fact="roles">What roles is he open to?</button>
+          <button type="button" data-question="What is Pingo?" data-fact="pingo_overview">What is Pingo?</button>
+          <button type="button" data-question="What is Oushad?" data-fact="oushad_overview">What is Oushad?</button>
+          <button type="button" data-question="What is FinAI?" data-fact="finai_overview">What is FinAI?</button>
           <button type="button" data-question="How does Logly recover?" data-fact="logly_replay">How does Logly recover?</button>
           <button type="button" data-question="What did he build on ARC?" data-fact="arc_retrieval">What did he build on ARC?</button>
           <button type="button" data-question="What skills does he have?" data-fact="resume_languages">What skills does he have?</button>
