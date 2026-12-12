@@ -433,6 +433,13 @@ function hideStarters() {
 }
 
 async function localQuestion(question, source) {
+  const { localFacts } = await import("./agent-knowledge.ts");
+  const facts = matchIntent(question, projects) ? [] : localFacts(question);
+  if (facts.length) {
+    resetAnswer();
+    if (consolePanel.open) renderSelection({ facts });
+    return;
+  }
   const normalize = text => text.toLowerCase().trim().replace(/[?!.]+$/, "");
   const starter = [...suggestions.querySelectorAll("[data-fact]")]
     .find(button => normalize(button.dataset.question) === normalize(question));

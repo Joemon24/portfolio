@@ -1,26 +1,222 @@
 [
-  {"id":"bio","text":"AI engineer in Bengaluru building LLM systems that keep working when things break.","source_url":"https://joemon24.github.io/portfolio/#main"},
-  {"id":"roles","text":"Open to Applied AI, agentic AI, and forward-deployed roles.","source_url":"https://joemon24.github.io/portfolio/#main"},
-  {"id":"internship","text":"Student Innovation Assistant (Intern) at CoCreate Ventures","source_url":"https://joemon24.github.io/portfolio/#main"},
-  {"id":"arc_retrieval","project":"arc","text":"Built hybrid retrieval with PostgreSQL full-text search, pgvector, and reciprocal rank fusion.","source_url":"https://joemon24.github.io/portfolio/#arc"},
-  {"id":"arc_integration","project":"arc","text":"Integrated OpenRouter, revalidated tenant access, and added regression tests.","source_url":"https://joemon24.github.io/portfolio/#arc"},
-  {"id":"arc_budget","project":"arc","text":"Retrieval now respects the caller’s context limit and a separate prompt budget.","source_url":"https://github.com/arc-ive/arc/pull/264"},
-  {"id":"arc_prs","project":"arc","text":"53 merged PRs across the team repository.","source_url":"https://github.com/arc-ive/arc/pulls?q=is%3Apr+is%3Amerged+author%3AJoemon24"},
-  {"id":"arc_stack","project":"arc","text":"Python, FastAPI, PostgreSQL, pgvector, OpenRouter","source_url":"https://joemon24.github.io/portfolio/#arc"},
-  {"id":"logly_problem","project":"logly","text":"A consumer can crash after storing an event and before analyzing it. Restarting must recover the incident without duplicating evidence.","source_url":"https://joemon24.github.io/portfolio/#logly"},
-  {"id":"logly_replay","project":"logly","text":"Built Linux log collection and hardened incident replay with deterministic event IDs and Kafka offsets that commit after analysis.","source_url":"https://joemon24.github.io/portfolio/#logly"},
-  {"id":"logly_result","project":"logly","text":"5 unique events, 1 incident. Live CI verified that recovery left the stored event untouched and advanced the committed offset.","source_url":"https://github.com/Joemon24/Logly/actions/runs/43017590957"},
-  {"id":"logly_stack","project":"logly","text":"Go, Kafka, Python, Elasticsearch, SQLite","source_url":"https://joemon24.github.io/portfolio/#logly"},
-  {"id":"emotion_task","project":"emotion","text":"Classify short text into six emotion labels and serve predictions through an API.","source_url":"https://joemon24.github.io/portfolio/#emotion"},
-  {"id":"emotion_model","project":"emotion","text":"Trained a Bi-GRU text classifier and packaged inference as a Dockerized FastAPI service.","source_url":"https://joemon24.github.io/portfolio/#emotion"},
-  {"id":"emotion_metrics","project":"emotion","text":"85.75% accuracy and 81.96% macro-F1 on 2,000 held-out samples.","source_url":"https://joemon24.github.io/portfolio/#emotion"},
-  {"id":"emotion_stack","project":"emotion","text":"PyTorch, FastAPI, Docker","source_url":"https://joemon24.github.io/portfolio/#emotion"},
-  {"id":"fraiseql_fix","project":"fraiseql","text":"Diagnosed a Rust benchmark compilation failure and arrived at the same fix as the maintainers.","source_url":"https://github.com/fraiseql/fraiseql-python/pull/491"},
-  {"id":"fraiseql_status","project":"fraiseql","text":"The PR closed unmerged after they shipped an equivalent fix.","source_url":"https://github.com/fraiseql/fraiseql-python/pull/491"},
-  {"id":"churn","project":"churn","text":"Built a churn prediction pipeline and compared logistic regression, random forest, and XGBoost.","source_url":"https://joemon24.github.io/portfolio/#churn"},
-  {"id":"evals","text":"I’m working on evaluations that check whether AI agents complete tasks, respect constraints, and recover from tool errors.","source_url":"https://joemon24.github.io/portfolio/#about"},
-  {"id":"github_handle","text":"GitHub: Joemon24","source_url":"https://github.com/Joemon24"},
-  {"id":"linkedin_school","text":"Sri Siddhartha Institute of Technology","source_url":"https://www.linkedin.com/in/joemon24/"},
-  {"id":"resume_languages","text":"Languages: Python, SQL, Go; working exposure to JavaScript and Rust","source_url":"https://joemon24.github.io/portfolio/assets/Joemon-Joy-Resume.pdf"},
-  {"id":"resume_degree","text":"B.E. in Computer Science and Engineering","source_url":"https://joemon24.github.io/portfolio/assets/Joemon-Joy-Resume.pdf"}
+  {
+    "id": "bio",
+    "text": "AI engineer in Bengaluru building LLM systems that keep working when things break.",
+    "source_url": "https://joemon24.github.io/portfolio/#main"
+  },
+  {
+    "id": "roles",
+    "text": "Open to AI Engineer, Agentic AI Engineer, Conversational AI Engineer, AI Solutions Engineer and Forward-Deployed Engineering opportunities.",
+    "source_url": "https://joemon24.github.io/portfolio/#main"
+  },
+  {
+    "id": "internship",
+    "text": "Student Innovation Assistant (Intern) at CoCreate Ventures",
+    "source_url": "https://joemon24.github.io/portfolio/#main"
+  },
+  {
+    "id": "arc_retrieval",
+    "project": "arc",
+    "text": "Built hybrid retrieval with PostgreSQL full-text search, pgvector, and reciprocal rank fusion.",
+    "source_url": "https://joemon24.github.io/portfolio/#arc"
+  },
+  {
+    "id": "arc_integration",
+    "project": "arc",
+    "text": "Integrated OpenRouter, revalidated tenant access, and added regression tests.",
+    "source_url": "https://joemon24.github.io/portfolio/#arc"
+  },
+  {
+    "id": "arc_budget",
+    "project": "arc",
+    "text": "Retrieval now respects the caller’s context limit and a separate prompt budget.",
+    "source_url": "https://github.com/arc-ive/arc/pull/264"
+  },
+  {
+    "id": "arc_prs",
+    "project": "arc",
+    "text": "53 merged PRs across the team repository.",
+    "source_url": "https://github.com/arc-ive/arc/pulls?q=is%3Apr+is%3Amerged+author%3AJoemon24"
+  },
+  {
+    "id": "arc_stack",
+    "project": "arc",
+    "text": "Python, FastAPI, PostgreSQL, pgvector, OpenRouter",
+    "source_url": "https://joemon24.github.io/portfolio/#arc"
+  },
+  {
+    "id": "logly_problem",
+    "project": "logly",
+    "text": "A consumer can crash after storing an event and before analyzing it. Restarting must recover the incident without duplicating evidence.",
+    "source_url": "https://joemon24.github.io/portfolio/#logly"
+  },
+  {
+    "id": "logly_replay",
+    "project": "logly",
+    "text": "Built Linux log collection and hardened incident replay with deterministic event IDs and Kafka offsets that commit after analysis.",
+    "source_url": "https://joemon24.github.io/portfolio/#logly"
+  },
+  {
+    "id": "logly_result",
+    "project": "logly",
+    "text": "5 unique events, 1 incident. Live CI verified that recovery left the stored event untouched and advanced the committed offset.",
+    "source_url": "https://github.com/Joemon24/Logly/actions/runs/43017590957"
+  },
+  {
+    "id": "logly_stack",
+    "project": "logly",
+    "text": "Go, Kafka, Python, Elasticsearch, SQLite",
+    "source_url": "https://joemon24.github.io/portfolio/#logly"
+  },
+  {
+    "id": "emotion_task",
+    "project": "emotion",
+    "text": "Classify short text into six emotion labels and serve predictions through an API.",
+    "source_url": "https://joemon24.github.io/portfolio/#emotion"
+  },
+  {
+    "id": "emotion_model",
+    "project": "emotion",
+    "text": "Trained a Bi-GRU text classifier and packaged inference as a Dockerized FastAPI service.",
+    "source_url": "https://joemon24.github.io/portfolio/#emotion"
+  },
+  {
+    "id": "emotion_metrics",
+    "project": "emotion",
+    "text": "85.75% accuracy and 81.96% macro-F1 on 2,000 held-out samples.",
+    "source_url": "https://joemon24.github.io/portfolio/#emotion"
+  },
+  {
+    "id": "emotion_stack",
+    "project": "emotion",
+    "text": "PyTorch, FastAPI, Docker",
+    "source_url": "https://joemon24.github.io/portfolio/#emotion"
+  },
+  {
+    "id": "fraiseql_fix",
+    "project": "fraiseql",
+    "text": "Diagnosed a Rust benchmark compilation failure and arrived at the same fix as the maintainers.",
+    "source_url": "https://github.com/fraiseql/fraiseql-python/pull/491"
+  },
+  {
+    "id": "fraiseql_status",
+    "project": "fraiseql",
+    "text": "The PR closed unmerged after they shipped an equivalent fix.",
+    "source_url": "https://github.com/fraiseql/fraiseql-python/pull/491"
+  },
+  {
+    "id": "churn",
+    "project": "churn",
+    "text": "Built a churn prediction pipeline and compared logistic regression, random forest, and XGBoost.",
+    "source_url": "https://joemon24.github.io/portfolio/#churn"
+  },
+  {
+    "id": "evals",
+    "text": "I’m working on evaluations that check whether AI agents complete tasks, respect constraints, and recover from tool errors.",
+    "source_url": "https://joemon24.github.io/portfolio/#about"
+  },
+  {
+    "id": "github_handle",
+    "text": "GitHub: Joemon24",
+    "source_url": "https://github.com/Joemon24"
+  },
+  {
+    "id": "linkedin_school",
+    "text": "Sri Siddhartha Institute of Technology",
+    "source_url": "https://www.linkedin.com/in/joemon24/"
+  },
+  {
+    "id": "resume_languages",
+    "text": "Languages: Python, SQL, Go; working exposure to JavaScript and Rust",
+    "source_url": "https://joemon24.github.io/portfolio/assets/Joemon-Joy-Resume.pdf"
+  },
+  {
+    "id": "resume_degree",
+    "text": "B.E. in Computer Science and Engineering",
+    "source_url": "https://joemon24.github.io/portfolio/assets/Joemon-Joy-Resume.pdf"
+  },
+  {
+    "id": "pingo_overview",
+    "project": "pingo",
+    "text": "Pingo is an AI customer support agent that classifies inquiries, retrieves PostgreSQL knowledge sections and generates structured cited drafts for human review.",
+    "source_url": "https://github.com/Joemon24/Pingo/blob/main/README.md"
+  },
+  {
+    "id": "pingo_grounding",
+    "project": "pingo",
+    "text": "Pingo validates retrieved article IDs, exact source snippets and claims present in the reply. Invalid citations route to human review. Citation provenance alone does not establish factual support.",
+    "source_url": "https://github.com/Joemon24/Pingo/blob/main/README.md"
+  },
+  {
+    "id": "pingo_reliability",
+    "project": "pingo",
+    "text": "Pingo separates persisted human approval from Gmail sending, which is disabled by default. Processing leases and bounded attempts support recovery; uncertain delivery requires reconciliation.",
+    "source_url": "https://github.com/Joemon24/Pingo/blob/main/README.md"
+  },
+  {
+    "id": "pingo_eval",
+    "project": "pingo",
+    "text": "Pingo has claim-level evaluation for seeded errors, extraction coverage and reference-label agreement, plus mocked tests for routing, provider failures, duplicate events and delivery safeguards.",
+    "source_url": "https://github.com/Joemon24/Pingo/blob/main/README.md"
+  },
+  {
+    "id": "pingo_stack",
+    "project": "pingo",
+    "text": "Pingo uses Python, FastAPI, Pydantic AI, Groq, PostgreSQL and the Gmail API.",
+    "source_url": "https://github.com/Joemon24/Pingo/blob/main/README.md"
+  },
+  {
+    "id": "oushad_overview",
+    "project": "oushad",
+    "text": "Oushad is a voice-first pharmacy procurement prototype built for the Scaler × Wispr Flow Build for Bharat Hackathon. Editable transcripts become structured purchase orders.",
+    "source_url": "https://github.com/Joemon24/Oushad/blob/main/README.md"
+  },
+  {
+    "id": "oushad_ambiguity",
+    "project": "oushad",
+    "text": "Oushad uses deterministic extraction, catalog validation and clarification for ambiguous medicine identities, strengths and quantities. Changes invalidate review confirmation and revised commercial terms require retailer acceptance.",
+    "source_url": "https://github.com/Joemon24/Oushad/blob/main/README.md"
+  },
+  {
+    "id": "oushad_eval",
+    "project": "oushad",
+    "text": "Oushad documents 40 core and 176 additional authored extraction fixtures, 216 total. They measure text normalization and structured order extraction, not real-world speech recognition accuracy.",
+    "source_url": "https://github.com/Joemon24/Oushad/blob/main/README.md"
+  },
+  {
+    "id": "oushad_stack",
+    "project": "oushad",
+    "text": "Oushad uses React, Node.js, Express.js, MySQL and user-side Wispr Flow dictation. Its current extraction is deterministic and does not use an LLM. Integer-paise arithmetic calculates prices.",
+    "source_url": "https://github.com/Joemon24/Oushad/blob/main/README.md"
+  },
+  {
+    "id": "finai_overview",
+    "project": "finai",
+    "text": "FinAI is an agentic financial risk intelligence workstation using controlled synthetic holdings, prices and policy excerpts. It is not a production banking, lending or debt collection system.",
+    "source_url": "https://github.com/Joemon24/FinAI/blob/main/README.md"
+  },
+  {
+    "id": "finai_architecture",
+    "project": "finai",
+    "text": "FinAI uses LangGraph orchestration and nine standard read-only MCP tools for deterministic risk calculations, stress tests, policy retrieval and evidence-linked reports. Typed results are checked against backend calculations or stored receipts.",
+    "source_url": "https://github.com/Joemon24/FinAI/blob/main/README.md"
+  },
+  {
+    "id": "finai_reliability",
+    "project": "finai",
+    "text": "FinAI validates tool plans and evidence, bounds transport retries and labels deterministic fallback when optional Groq planning fails. Persistent limit changes require a separate approval API.",
+    "source_url": "https://github.com/Joemon24/FinAI/blob/main/README.md"
+  },
+  {
+    "id": "finai_eval",
+    "project": "finai",
+    "text": "FinAI checked-in reports record 50/50 portable tests and 12/12 deterministic golden expected outcomes. Golden cases cover numerical and citation checks, clarification, refusal and evidence faults on synthetic data; they are not twelve arithmetic-only tests.",
+    "source_url": "https://github.com/Joemon24/FinAI/blob/main/backend/evals/results.json"
+  },
+  {
+    "id": "finai_stack",
+    "project": "finai",
+    "text": "FinAI uses Python, FastAPI, LangGraph, MCP, optional Groq, PostgreSQL or SQLite, and Next.js.",
+    "source_url": "https://github.com/Joemon24/FinAI/blob/main/README.md"
+  }
 ]

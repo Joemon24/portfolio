@@ -4,7 +4,7 @@ export const MAX_QUESTION_LENGTH = 300;
 export const FACTS = new Map(facts.map(fact => [fact.id, fact]));
 export const ACTION_ARGS = Object.freeze({
   show_best_work: {},
-  show_project: { project: ["arc", "logly", "emotion", "pingo", "fraiseql", "churn"] },
+  show_project: { project: ["arc", "logly", "emotion", "pingo", "oushad", "finai", "fraiseql", "churn"] },
   replay_crash: {},
   run_retrieval: { query: [undefined, "tenant access", "incident escalation"] },
   open_resume: {},
